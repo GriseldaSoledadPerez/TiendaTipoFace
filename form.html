@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en" translate="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="./css/inicio.css">
+    <link rel="stylesheet" href="./css/form.css">
+</head>
+<body>
+    <div class="principal">
+    <header>
+        <h1>Mi Tienda</h1>
+            <nav>
+            <ul><li><a href="index.html"><i class="fa-solid fa-house" title="Home"></i></a></li>
+            <li><a href="shop.html"><i class="fa-solid fa-store" title="Tienda"></i></a></li>
+            <li><a href="menu.html"><i class="fa-solid fa-bars" title="Menú"></i></a></li>
+            <li><a href="calculadora.html"><i class="fa-solid fa-calculator" title="Calculadora"></i></a> </li>
+            <li><a href="form.html"><i class="fa-brands fa-facebook-messenger" title="Contacto"></i></a></li>
+            <li><i id="theme-toggle" class="fa-solid fa-moon" title="Modo"></i></li></ul>
+        </nav>
+    </header>
+    <main>
+
+        <section class="formulario">
+           
+            <form action="https://formspree.io/f/mandvqnn" method="POST">
+                <div class="cabecera">
+    <div class="cab-izq">
+        <i class="fa-solid fa-user"></i>
+        <p>Perez Griselda</p>
+    </div>
+
+    <div class="cab-der">
+       <a href="https://wa.me/5491134999150?text=Hola%20Sole,%20te%20contacto%20por" target="_blank"> <i class="fa-solid fa-phone"></i></a>
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=perezgriseldasoledad@gmail.com" target="_blank"><i class="fa-solid fa-envelope"></i></a>
+    </div>
+</div>
+
+  <label for="nombre">Nombre</label>
+  <input type="text" id="nombre" name="nombre" class="input-estandar"  required  placeholder="Ingrese su nombre"/>
+
+  <label for="telefono">Teléfono</label>
+  <input
+    type="tel"
+    id="telefono"
+    name="telefono"
+    class="input-estandar"
+    required
+    placeholder="(XX) XXXXX-XXXX"
+  />
+
+  <label for="mensaje">Mensaje</label>
+  <textarea
+    cols="70"
+    rows="10"
+    placeholder="Realiza tu pedido"
+    id="mensaje"
+    name="mensaje"
+    class="input-estandar"
+    required
+  ></textarea>
+
+  </fieldset>
+
+  <div class="separar">
+    <fieldset class="contboton">
+      <input type="submit" value="Enviar" class="enviar" /><i class="fa-regular fa-paper-plane"></i>
+
+    </fieldset>
+  </div>
+</form></section>
+    </main>
+    <footer>© 2025 Desarrollado por Pérez Griselda Soledad. Todos los derechos reservados.</footer>
+    <script src="./scrips/modo.js"></script>
+</body>
+</html>

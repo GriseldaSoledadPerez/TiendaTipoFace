@@ -1,0 +1,77 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.calculadora {
+  background: #0866ff;
+  max-width: 80%;         /* se adapta al ancho del celu */
+  width: 380px;           /* en pantallas grandes mantiene tamaño */
+  margin: 40px auto;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.4);
+  text-align: center;
+}
+
+#display {
+  width: 90%;
+    height: 3.5rem;  
+  font-size: 24px;
+  text-align: right;
+  margin-bottom: 15px;
+  border: none;
+  border-radius: 10px;
+  padding-right: 10px;
+  background-color: #fff;
+}
+body.dark-mode .calculadora input {
+  color: #000000;         
+}
+
+/*  botones generales */
+button {
+    width: 18vw;            /* botones se adaptan al ancho del celu */
+  max-width: 60px;  
+  height: 3.5rem;
+  margin: 5px;
+  font-size: 18px;
+  font-weight: bold;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: 0.2s;
+}
+button:hover{
+  cursor: pointer;
+}
+button:active{
+  transform: scale(1.05);
+  box-shadow: rgba(0,0,0,0.23);
+}
+.operador{
+  background-color: aquamarine;
+}
+#ac{
+  background-color: darksalmon;
+}
+.igual{
+  width: calc(20% - 10px);
+}
+
+footer{
+  transition: background 0.3s, color 0.3s;
+}
+/* 📱 Ajuste para pantallas chicas (menos de 360px) */
+@media (max-width: 360px) {
+
+  button {
+    width: 13vw;     /* más chico para que entren 4 por fila */
+    height: 2.5rem;
+    margin: 4px;
+    font-size: 16px;
+  }
+
+  #display {
+    font-size: 15px;
+  }
+}

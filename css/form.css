@@ -1,0 +1,174 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+header{
+    color: rgb(0, 0, 0);
+}
+body.dark-mode .input-estandar {
+  
+  background-color: #3780f7;
+  color: #ffffff;
+  border: 1px solid #555;
+}
+body.dark-mode .formulario{
+    border: 1px solid #dadada;
+}
+body.dark-mode form{
+    background-color: #000000;
+}
+body.dark-mode .enviar{
+    background-color: #0866ff;
+    border: none;
+}
+body.dark-mode label{
+    background-color: #333;
+}
+
+.formulario{
+     width: 90%;
+     margin-top: 17px;
+     border: 1px solid #000000;     /* Borde gris */
+}
+form{
+  margin-bottom: 30px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1); /* Sombra leve */
+  border-radius: 15px;
+  background: #e5e5e5;
+  display: flex;
+  flex-direction: column;
+
+} 
+
+.cabecera {
+    border: 1px solid #000000; 
+    background-color: #0866ff;
+    color: aliceblue;
+    display: flex;
+    justify-content: space-between; /* separa izquierda y derecha */
+    align-items: center;
+    padding: 10px;
+    font-size: 20px;
+}
+
+/* Grupo izquierda */
+.cab-izq {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Grupo derecha */
+.cab-der {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-right: 10px;
+}
+.cabecera .fa-user {
+    background-color: #e5e5e5; /* gris claro */
+    color: #555;    
+    border-radius: 50%;        /* lo vuelve redondo */
+    display: inline-flex;      /* permite centrar */
+    justify-content: center;
+    align-items: center;
+    width: 40px;               /* ancho del círculo */
+    height: 40px;              /* alto del círculo */
+    font-size: 18px;           /* tamaño del icono */
+}
+.cabecera i{
+    color: #e5e5e5;
+}
+label {
+    display: inline-block;
+    max-width: 20%;
+    background-color:   #dadada ;
+    padding: 10px 15px;
+    border-radius: 16px;
+    margin: 15px 0 5px 15px;
+    box-shadow: inset 0 2px 8px rgba(0,0,0,0.12);
+    
+}
+
+
+input{
+  border-radius: 16px;
+}
+.input-estandar {
+    align-self: flex-end;    /* los manda a la derecha */
+    max-width: 70%;
+    width: 70%;
+    background-color: #0866ff;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 16px 16px 0 16px;
+    border: none;
+    outline: none;
+    font-size: 1rem;
+    margin-bottom: 20px;
+}
+.input-estandar::placeholder {
+    color: #333;
+}
+
+/* El nuevo estilo del botón */
+.separar {
+    /* Estilos del botón: Azul Facebook y ancho */
+    width: 90%; /* Ocupa todo el ancho dentro de .separar */
+    background-color: #0866ff; /* Azul Facebook/Messenger */
+    color: white; /* Texto blanco */
+    border-radius: 13px; /* Bordes redondeados */
+    padding: 10px;
+    font-size: 1rem;
+    cursor: pointer;
+
+    /* Estilos Flexbox para alinear el texto y el ícono */
+    display: flex; /* Centra el contenido horizontalmente *calmente */
+    margin-left: 15px;
+    gap: 8px; /* Espacio entre el texto y el ícono */
+}
+.contboton{
+    width: 100%;
+    margin: 5px;
+    border: none;
+    display: flex;
+    justify-content: space-between;
+}
+
+.enviar {
+    font-weight: bold;
+    font-size: 1.2rem;
+    border: none;
+    background-color: #0866ff;
+    color: white;
+    display: flex;              /* Centra contenido */
+    align-items: center;        /* Centra vertical */
+    justify-content: center;    /* Centra horizontal */
+    gap: 8px;                   /* Espacio entre texto e ícono */
+    width: 100%;                /* Botón ancho completo */
+}
+.enviar i {
+    /* Asegura que el ícono sea blanco como el resto del botón */
+    color: white; 
+    font-size: 1.1rem;
+}
+footer{
+    text-align: center;
+}
+@media (max-width: 390px) {
+    .separar{
+        margin-left: 4px;
+        font-size: 1rem;
+    }
+    .cabecera{
+        font-size: 18px;
+    }
+
+}
+
+

@@ -1,0 +1,246 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f7f7f7;
+    color: #000000;
+    transition: background 0.3s, color 0.3s;
+}
+/* 🌙 Modo oscuro */
+body.dark-mode {
+  background-color: #000000;
+  color: #e0e0e0;
+}
+
+/* Ajustá colores según tus elementos */
+body.dark-mode header,
+body.dark-mode footer {
+  background-color: #000000;
+}
+
+body.dark-mode .card {
+  background-color: #000000;
+}
+
+/* Cambiar color de los íconos en modo oscuro */
+body.dark-mode i {
+  color: #ffffff; /* blanco */
+  transition: color 0.3s;
+}
+
+
+.principal{
+    max-width: 600px;
+    width: 100%;
+
+}
+nav{
+    border-bottom: 2px solid #3f3f3f; /* azul de Facebook */
+    padding-bottom: 12px;
+    transition: background 0.3s, color 0.3s;
+}
+nav ul{
+    list-style: none;
+}
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 0 0;
+  display: flex;             
+  justify-content: space-around; 
+  width: 100%;
+}
+nav i {
+     color: #000000;
+      font-size: 34px;
+     cursor: pointer;
+     border-bottom: 3px ;
+}
+nav ul li a{
+     text-decoration: none; 
+     color: #000000;
+     border-bottom: 3px solid transparent;
+}
+.tituloContador{
+    display: flex;
+    justify-content: space-between;
+     align-items: center;
+    padding: 1rem 1.5rem;
+}
+h2{
+  font-size: 2rem;
+}
+#contador-carrito {
+    background-color: #000000;
+    color: #f7f7f7;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-weight: bold;
+}
+/* Texto del contador "Carrito: 0" */
+.dark-mode #contador-carrito {
+    background-color: #ffffff;
+    color: #000000;
+}
+
+#productos-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    
+}
+.card{
+  display: flex;
+  width: 90%;
+    margin: 5px 2px;
+    align-items: center;
+}
+.card img{
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover; 
+    margin: 5px;
+}
+
+.card p{
+    margin-right: 10px;
+}
+.card span{
+  padding: 20px;
+}
+.nombreprod{
+  font-weight: bold;
+  font-size: 20px;
+  margin-top: 5px;
+  margin-bottom: 5px;
+}
+.fa-shopping-cart{
+  font-size: 20px;
+  padding: 3px 15px;
+}
+.botonesCarrito{
+  padding: 10px 0px;
+}
+.botonesCarrito button{
+  width: 150px;
+  padding: 8px 25px;
+  font-size: 14px;
+  border: 1px solid transparent;
+  border-radius: 5px;
+  margin: 5px 0 0 0;
+  background-color: #0866ff;
+  color: #e0e0e0;
+}
+.botonesCarrito .botonAgregar{
+  margin-right: 5px;
+}
+.botonesCarrito .botonRemover {
+  background-color:   #bcbcc4;
+  color: #000000;
+}
+
+
+footer{
+  transition: background 0.3s, color 0.3s;
+}
+/* --- Lo tuyo igual, NO se toca el diseño --- */
+
+@media (max-width: 500px) {
+    h2 {
+        font-size: 1.5rem; /* más chico */
+    }
+
+  .card {
+    width: 95%;
+    padding: 5px;
+    gap: 8px;
+  }
+
+  .card img {
+    width: 90px;
+    height: 90px;
+  }
+
+  .nombreprod {
+    font-size: 16px;
+  }
+
+  .card span {
+    padding: 10px;
+  }
+
+  /* Botones más chicos pero en la misma posición */
+  .botonesCarrito button {
+    width: 110px;
+    padding: 6px 15px;
+    font-size: 12px;
+  }
+
+  #contador-carrito {
+    font-size: 14px;
+    padding: 0.3rem 0.8rem;
+  }
+
+  h2 {
+    font-size: 1.6rem;
+  }
+
+  nav i {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 390px) {
+    h2 {
+        font-size: 1.2rem; /* más chico */
+    }
+
+  .card img {
+    width: 75px;
+    height: 75px;
+  }
+
+  .nombreprod {
+    font-size: 15px;
+  }
+
+  .botonesCarrito button {
+    width: 100px;
+    padding: 5px 10px;
+    font-size: 11px;
+  }
+
+  .card span {
+    padding: 5px;
+  }
+}
+
+@media (max-width: 330px) {
+    h2 {
+        font-size: 1.1rem; /* más chico */
+    }
+
+  .card {
+    gap: 5px;
+  }
+  
+  .card img {
+    width: 65px;
+    height: 65px;
+  }
+
+  .nombreprod {
+    font-size: 14px;
+  }
+
+  .botonesCarrito button {
+    width: 70px;
+    font-size: 10px;
+    padding: 4px 8px;
+  }
+}
