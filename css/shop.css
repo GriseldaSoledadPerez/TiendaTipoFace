@@ -22,6 +22,7 @@ body.dark-mode footer {
   background-color: #000000;
 }
 
+
 body.dark-mode .card {
   background-color: #000000;
 }
@@ -147,6 +148,7 @@ h2{
 
 footer{
   transition: background 0.3s, color 0.3s;
+   text-align: center;
 }
 /* --- Lo tuyo igual, NO se toca el diseño --- */
 
@@ -190,7 +192,7 @@ footer{
     font-size: 1.6rem;
   }
 
-  nav i {
+  nav i { 
     font-size: 28px;
   }
 }

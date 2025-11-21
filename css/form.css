@@ -10,6 +10,9 @@ main{
 header{
     color: rgb(0, 0, 0);
 }
+body.dark-mode header h1 {
+  color: white;
+}
 body.dark-mode .input-estandar {
   
   background-color: #3780f7;
